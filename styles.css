@@ -156,6 +156,7 @@ img {
   padding-bottom:10px;
   width: 100%;
   z-index: 20;
+  text-align: center;
 }
 
 #footer a {
