@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Drop Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body> 
+    <audio id="good-drop-sound" src="audio/good-drop.mp3"></audio>
+    <audio id="bad-drop-sound" src="audio/bad-drop.mp3"></audio>
+    <div id="titleScreen">
+      <h1>Welcome to Water Drop!</h1>
+      <h2>Select a difficulty:</h2>
+      <button id="easy" onclick="setDifficulty(1)">Easy</button>
+      <button id="medium" onclick="setDifficulty(2)">Medium</button>
+      <button id="hard" onclick="setDifficulty(3)">Hard</button>
+    </div>
+    <div id="game-wrapper" class="game-wrapper">
+        <div class="title-row">
+            <img src="https://seeklogo.com/images/C/charity-water-logo-9121D887A9-seeklogo.com.png" alt="charity: water logo">
+            <h1 class="game-title">Water Drop</h1>
+        </div>
+        <p class="game-tagline">Catch the good drops, avoid the bad ones!</br>Make it to 20 points!</p>
+        <div class="score-panel">
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="timer">Time: <span id="time">0</span>s</div>
+            <div class="difficulty">Difficulty: <span id="difficulty">Easy</span></div>
+            <button id="start-btn">Start Game</button>
+        </div>
+        
+        <div id="game-container">
+        </div>
+    </div> 
+    
+    <div id="end-screen">
+      <div id="win">
+        <h1>Nice job!</h1>
+        <p>You got <span id="points"></span> points!</p>
+      </div>
+      <div id="lose">
+        <h1>Try again!</h1>
+        <p>You got <span id="points"></span> points! Try again to get at least 20 points!</p>
+      </div>
+      <button class="end-screen-btn" onclick="startGame()">Start New Game</button>
+      <button class="end-screen-btn" onclick="showTitleScreen()">Back to Title Screen</button>
+    </div>
+
+    <div id="footer">
+      <p>Interested in learning more about <span id="organization">charity: water</span> or want to donate? <a target="_blank" href="https://www.charitywater.org/">Learn More</a></p>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
